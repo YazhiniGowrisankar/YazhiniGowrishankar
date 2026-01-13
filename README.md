@@ -44,12 +44,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YazhiniGowrisankar&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/github/stars/YazhiniGowrisankar?style=for-the-badge&color=yellow" alt="Stars" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YazhiniGowrisankar&theme=radical" />
 </p>
 
+<p align="center">
+  <img src="https://ghchart.rshah.org/YazhiniGowrisankar" alt="GitHub Contribution Graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YazhiniGowrisankar&theme=radical&no-frame=true&row=1" />
+</p>
 
 ---
 
