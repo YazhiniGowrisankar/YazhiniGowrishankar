@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Yazhini G P</h1>
-<h3 align="center" style="color:#61dafb;">🎓 Pre-final Year CSE Student | 💻 Full-Stack & UI/UX Learner | 🔧 Exploring Real-Time Projects</h3>
+<h3 align="center" style="color:#61dafb;">🎓 Final Year CSE Student | 💻 Full-Stack & UI/UX Learner | 🔧 Exploring Real-Time Projects</h3>
 
 ---
 
